@@ -1,0 +1,17 @@
+# Build outputs
+Debug/
+Release/
+
+# Eclipse/IDE settings
+.settings/
+*.launch
+.project
+.cproject
+
+# VS Code settings (opcjonalnie)
+
+# Temp files
+*.swp
+*.tmp
+*.bak
+*.log
