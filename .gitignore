@@ -1,6 +1,7 @@
 # Build outputs
 Debug/
 Release/
+.metadata/
 
 # Eclipse/IDE settings
 .settings/
