@@ -3,12 +3,9 @@ Debug/
 Release/
 
 # Eclipse/IDE settings
+.metadata/
 .settings/
 *.launch
-.project
-.cproject
-
-# VS Code settings (opcjonalnie)
 
 # Temp files
 *.swp
